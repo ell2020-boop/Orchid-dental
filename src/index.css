@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+    font-family: var(--font-sans);
+    color: #1f0f18;
+    background-color: #f6eef2;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background: linear-gradient(160deg, #fffdfc 0%, #f5ecf0 42%, #ecdfe6 76%, #f7f0f4 100%);
+    background-attachment: fixed;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #7a1c4b;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes heroAmbientDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) scale(1.06);
+  }
+}
+
+@keyframes heroAmbientDriftAlt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-20px, 16px, 0) scale(1.05);
+  }
+}
+
+@keyframes ctaPulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  45%, 100% {
+    transform: scale(1.08, 1.24);
+    opacity: 0;
+  }
+}
+
+.hero-ambient-blob {
+  animation: heroAmbientDrift 16s ease-in-out infinite;
+}
+
+.hero-ambient-blob-alt {
+  animation: heroAmbientDriftAlt 20s ease-in-out infinite;
+}
+
+.cta-pulse-ring {
+  position: relative;
+}
+
+.cta-pulse-ring::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid #7a1c4b;
+  pointer-events: none;
+  animation: ctaPulseRing 3.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-ambient-blob,
+  .hero-ambient-blob-alt,
+  .cta-pulse-ring::after {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

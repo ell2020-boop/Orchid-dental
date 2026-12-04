@@ -1,0 +1,6 @@
+{
+  "name": "Orchid Dental Care",
+  "description": "Gentle, transparent cosmetic, restorative, orthodontic, and family dental care across Victoria Island and Lekki Phase 1 in Lagos, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
