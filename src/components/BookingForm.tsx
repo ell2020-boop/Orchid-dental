@@ -302,7 +302,7 @@ export function BookingForm({
             type="tel"
             inputMode="tel"
             autoComplete="tel"
-            placeholder="+234 803 555 018"
+            placeholder="+2348144771422"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             className="w-full h-12 sm:h-11 px-3 text-base sm:text-sm font-mono tabular-nums text-[#1f0f18] bg-white border border-[#d6c4cd] rounded-lg focus:border-[#7a1c4b] focus:outline-none"

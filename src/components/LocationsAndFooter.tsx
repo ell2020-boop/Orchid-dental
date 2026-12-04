@@ -98,7 +98,7 @@ export function LocationsSection({ onBookBranch }: LocationsSectionProps) {
                       aria-hidden="true"
                     />
                     <a
-                      href={`tel:${branch.phone.replace(/\D/g, '')}`}
+                      href={`tel:${branch.phone.replace(/[^\d+]/g, '')}`}
                       className="font-mono text-sm font-medium text-[#7a1c4b] hover:underline tabular-nums py-1"
                     >
                       {branch.phone}
@@ -279,7 +279,7 @@ export function Footer({ onSelectCategoryLink }: FooterProps) {
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#9c828f]">
           <p>&copy; 2026 Orchid Dental Care. All rights reserved.</p>
           <p className="font-mono tabular-nums">
-            Victoria Island +234 809 555 014 · Lekki Phase 1 +234 809 555 019
+            Victoria Island +2348144771422 · Lekki Phase 1 +2349059529299
           </p>
         </div>
       </div>
