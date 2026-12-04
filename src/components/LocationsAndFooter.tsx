@@ -279,7 +279,7 @@ export function Footer({ onSelectCategoryLink }: FooterProps) {
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#9c828f]">
           <p>&copy; 2026 Orchid Dental Care. All rights reserved.</p>
           <p className="font-mono tabular-nums">
-            Victoria Island +234 809 555 0148 · Lekki Phase 1 +234 809 555 0192
+            Victoria Island +234 809 555 014 · Lekki Phase 1 +234 809 555 019
           </p>
         </div>
       </div>
